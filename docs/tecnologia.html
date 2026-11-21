@@ -155,7 +155,7 @@
                 <div class="rounded-2xl border border-gray-200 p-6 md:p-8">
                     <p class="text-gray-700 mb-4">Três conectores nesta edição, cada um com API e webhook: <strong>Mercado Livre</strong>, <strong>Shopee</strong> e <strong>Temu</strong>. Além deles, o balcão pode cadastrar qualquer encomenda manualmente.</p>
                     <p class="text-gray-700 mb-4"><strong>Amazon</strong> e <strong>B2W</strong> não têm conector nesta edição: existem apenas no modelo de dados e não aparecem no filtro de canais.</p>
-                    <p class="text-gray-700">As notificações por WhatsApp dependem de configuração. O cache em Redis é opcional: o pacote Windows funciona sem um servidor Redis, e o estado do ponto fica no SQLite local.</p>
+                    <p class="text-gray-700">Nesta edição o Hub não escreve para o cliente: quem avisa é a pessoa do balcão, no WhatsApp da loja. O aviso automático existe no programa, mas vem desligado de fábrica e dependeria de um serviço de mensagens à parte — por isso não é promessa desta versão. O cache em Redis é opcional: o pacote Windows funciona sem um servidor Redis, e o estado do ponto fica no SQLite local.</p>
                 </div>
             </div>
         </div>
@@ -178,6 +178,10 @@
                     <div class="bg-white rounded-2xl border-l-4 border-amber-400 p-6">
                         <h3 class="font-bold text-gray-900 mb-2">Sem aplicativo móvel</h3>
                         <p class="text-sm text-gray-600">O Hub roda no computador do ponto. Não existe app para celular nesta edição. Quem dá o recado no celular, pelo chip da loja e sem mensalidade, é o <a href="https://gaspar.caracore.com.br/">Gaspar</a> no caixa da loja — e hoje o Hub não chama o Gaspar.</p>
+                    </div>
+                    <div class="bg-white rounded-2xl border-l-4 border-amber-400 p-6">
+                        <h3 class="font-bold text-gray-900 mb-2">Aviso automático ao cliente</h3>
+                        <p class="text-sm text-gray-600">O Hub marca na ficha do pedido que chegou a hora de o cliente ser avisado, mas nenhuma mensagem sai do computador nesta edição. A marca que aparece hoje afirma que o aviso foi enviado, e isso não acontece: o envio automático vem desligado de fábrica. Quem dá o recado é a pessoa do balcão.</p>
                     </div>
                     <div class="bg-white rounded-2xl border-l-4 border-amber-400 p-6">
                         <h3 class="font-bold text-gray-900 mb-2">Sem versão para Mac ou Linux</h3>
