@@ -152,7 +152,7 @@
                         <li class="flex items-start"><i class="fas fa-check hub-accent mr-3 mt-1"></i><span><strong>Uma cópia só do WAR:</strong> o WAR deixou de ser duplicado no pacote e passou a ser copiado só quando o conteúdo muda, sem reexpansão a cada subida.</span></li>
                         <li class="flex items-start"><i class="fas fa-check hub-accent mr-3 mt-1"></i><span><strong>Subida observável:</strong> cada etapa do launcher é registrada em <code>electron-startup.log</code>, e a espera passou a usar a porta de escuta e <code>/api/health/ready</code>.</span></li>
                         <li class="flex items-start"><i class="fas fa-check hub-accent mr-3 mt-1"></i><span><strong>Dependências atualizadas:</strong> Tomcat 10.1.60, Jackson 2.22.3, Netty 4.1.137, log4j 2.25.5 e commons-lang3 3.18.0.</span></li>
-                        <li class="flex items-start"><i class="fas fa-check hub-accent mr-3 mt-1"></i><span><strong>Base da atualização assinada:</strong> o programa passa a levar a chave pública Ed25519 embutida e um conferente que valida SHA-256 e assinatura do manifesto. O canal de atualização já publica o manifesto assinado. Esta versão ainda não baixa nem aplica atualização sozinha.</span></li>
+                        <li class="flex items-start"><i class="fas fa-check hub-accent mr-3 mt-1"></i><span><strong>Base da atualização assinada:</strong> o programa passa a levar a chave pública Ed25519 embutida e um conferente que valida SHA-256 e assinatura do manifesto. O manifesto assinado e o <code>latest.json</code> constam como arquivos da release, no GitHub; o canal de atualização ainda não serve o <code>latest.json</code> — responde <code>404 no_release</code>. Esta versão ainda não baixa nem aplica atualização sozinha.</span></li>
                         <li class="flex items-start"><i class="fas fa-check hub-accent mr-3 mt-1"></i><span><strong>Teto mensal do plano no fuso do Brasil:</strong> a virada do mês civil passou a sair de America/Sao_Paulo, sem depender do fuso da máquina.</span></li>
                         <li class="flex items-start"><i class="fas fa-check hub-accent mr-3 mt-1"></i><span><strong>Conferência de dependências offline:</strong> o gate compara o SBOM com uma lista aprovada interna, sem serviço de terceiros; 116 dependências, 0 bloqueantes.</span></li>
                     </ul>
@@ -192,7 +192,7 @@
                 <div class="bg-white rounded-2xl border-2 border-indigo-400 p-6 shadow-lg">
                     <h2 class="text-xl font-bold text-gray-900 mb-2">Pro: R$ 79,90/mês</h2>
                     <p class="text-gray-600 text-sm">Tudo do Free, sem teto de pacotes em estoque e de pedidos no mês, com backup automático. Inclui o suporte às integrações (credenciais, webhooks, etiquetas e mudanças de canal), com primeira resposta em até 24 horas.</p>
-                    <p class="text-gray-600 text-sm mt-2">Cobrança mensal, sem fidelidade. Contratação e ativação direto com a Cara Core; o site e o app não processam pagamento.</p>
+                    <p class="text-gray-600 text-sm mt-2">Cobrança mensal, sem fidelidade, a partir do GA (06/04/2027). Contratação e ativação direto com a Cara Core; o site e o app não processam pagamento.</p>
                     <p class="mt-3 text-sm"><a href="https://wa.me/5541999097797?text=Quero%20ativar%20o%20plano%20Pro%20do%20CaraCore%20Hub" class="hub-accent font-semibold hover:text-indigo-800" target="_blank" rel="noopener noreferrer">Falar sobre o Pro</a></p>
                 </div>
             </div>
